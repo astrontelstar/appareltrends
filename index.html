@@ -1,0 +1,1058 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apparel Trend Intelligence — Promo Industry Report 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --cream:       #F4EFE6;
+      --cream-light: #FDFAF4;
+      --ink:         #1A1718;
+      --ink-soft:    #4A4645;
+      --terra:       #BF5B2A;
+      --terra-light: #E8D4C5;
+      --gold:        #9A7B2F;
+      --rule:        #D8CFC3;
+      --card:        #FFFCF6;
+      --badge-free:  #2D6A4F;
+      --badge-paid:  #9A3B1B;
+      --badge-mix:   #7B5A2E;
+      --font-display: 'Playfair Display', Georgia, serif;
+      --font-body:    'DM Sans', system-ui, sans-serif;
+      --font-mono:    'DM Mono', 'Courier New', monospace;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background-color: var(--cream);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 17px;
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    /* ── GRAIN OVERLAY ── */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      opacity: .035;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+      background-repeat: repeat;
+      background-size: 128px;
+    }
+
+    /* ── LAYOUT ── */
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 2rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* ── MASTHEAD ── */
+    .masthead {
+      padding: 4.5rem 0 0;
+      border-bottom: 1px solid var(--rule);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .masthead-meta {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+      font-family: var(--font-mono);
+      font-size: .72rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--terra);
+      margin-bottom: 1.5rem;
+      opacity: 0;
+      transform: translateY(12px);
+      animation: fadeUp .6s ease forwards;
+    }
+
+    .masthead-meta::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--terra-light);
+    }
+
+    .masthead h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.8rem, 7vw, 5.2rem);
+      font-weight: 900;
+      line-height: 1.05;
+      letter-spacing: -.02em;
+      margin-bottom: .6rem;
+      opacity: 0;
+      transform: translateY(16px);
+      animation: fadeUp .7s .12s ease forwards;
+    }
+
+    .masthead h1 em {
+      font-style: italic;
+      color: var(--terra);
+    }
+
+    .masthead-sub {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-style: italic;
+      color: var(--ink-soft);
+      margin-bottom: 2rem;
+      opacity: 0;
+      transform: translateY(12px);
+      animation: fadeUp .7s .22s ease forwards;
+    }
+
+    .masthead-strip {
+      display: flex;
+      gap: 2rem;
+      padding: 1.1rem 0;
+      border-top: 1px solid var(--rule);
+      font-family: var(--font-mono);
+      font-size: .7rem;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
+      opacity: 0;
+      animation: fadeUp .6s .35s ease forwards;
+    }
+
+    /* ── INTRO ── */
+    .intro {
+      padding: 3rem 0 2.5rem;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .intro p {
+      font-size: 1.15rem;
+      line-height: 1.8;
+      color: var(--ink-soft);
+      max-width: 680px;
+    }
+
+    .intro p strong {
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    /* ── SECTION LABEL ── */
+    .section-label {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      font-family: var(--font-mono);
+      font-size: .7rem;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+      color: var(--terra);
+      padding: 2.5rem 0 1.5rem;
+    }
+
+    .section-label::before {
+      content: '▲';
+      font-size: .5rem;
+    }
+
+    /* ── TREND CARDS ── */
+    .trends-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .trend-card {
+      background: var(--card);
+      border: 1px solid var(--rule);
+      border-radius: 2px;
+      margin-bottom: 1.5rem;
+      overflow: hidden;
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity .55s ease, transform .55s ease, box-shadow .3s ease;
+    }
+
+    .trend-card.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .trend-card:hover {
+      box-shadow: 0 8px 40px rgba(26,23,24,.08);
+    }
+
+    .card-header {
+      display: grid;
+      grid-template-columns: 80px 1fr auto;
+      align-items: start;
+      gap: 1.25rem;
+      padding: 1.75rem 1.75rem 0;
+    }
+
+    .card-number {
+      font-family: var(--font-display);
+      font-size: 4rem;
+      font-weight: 900;
+      font-style: italic;
+      color: var(--terra-light);
+      line-height: 1;
+      user-select: none;
+      margin-top: -.25rem;
+    }
+
+    .card-title-area {
+      padding-top: .1rem;
+    }
+
+    .card-title {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: .3rem;
+    }
+
+    .card-title a {
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 2px solid transparent;
+      transition: border-color .2s ease, color .2s ease;
+    }
+
+    .card-title a:hover {
+      color: var(--terra);
+      border-bottom-color: var(--terra);
+    }
+
+    .card-subtitle {
+      font-size: .82rem;
+      font-style: italic;
+      color: var(--ink-soft);
+    }
+
+    .card-badges {
+      display: flex;
+      flex-direction: column;
+      gap: .4rem;
+      align-items: flex-end;
+      padding-top: .2rem;
+    }
+
+    .badge {
+      font-family: var(--font-mono);
+      font-size: .62rem;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      padding: .25rem .6rem;
+      border-radius: 2px;
+      white-space: nowrap;
+    }
+
+    .badge-free   { background: #D4EDE1; color: var(--badge-free); }
+    .badge-paid   { background: #F4DDD5; color: var(--badge-paid); }
+    .badge-freemium { background: #EDE3D0; color: var(--badge-mix); }
+
+    .card-body {
+      padding: 1.25rem 1.75rem 1.25rem calc(80px + 1.25rem + 1.75rem);
+    }
+
+    .card-desc {
+      font-size: .97rem;
+      line-height: 1.75;
+      color: var(--ink-soft);
+      margin-bottom: 1rem;
+    }
+
+    .card-desc a {
+      color: var(--terra);
+      text-decoration: none;
+      border-bottom: 1px solid var(--terra-light);
+      transition: border-color .2s;
+    }
+
+    .card-desc a:hover {
+      border-bottom-color: var(--terra);
+    }
+
+    .card-stat {
+      background: var(--cream);
+      border-left: 3px solid var(--terra);
+      padding: .7rem 1rem;
+      margin: 1rem 0;
+      font-family: var(--font-display);
+      font-style: italic;
+      font-size: 1.05rem;
+      color: var(--terra);
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: .75rem;
+      margin-top: 1rem;
+    }
+
+    .card-grid-item {
+      background: var(--cream);
+      padding: .9rem 1rem;
+      border-radius: 2px;
+    }
+
+    .card-grid-item .label {
+      font-family: var(--font-mono);
+      font-size: .62rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--terra);
+      margin-bottom: .3rem;
+    }
+
+    .card-grid-item .value {
+      font-size: .88rem;
+      line-height: 1.5;
+      color: var(--ink-soft);
+    }
+
+    .card-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .6rem;
+      padding: 1.1rem 1.75rem 1.4rem calc(80px + 1.25rem + 1.75rem);
+      border-top: 1px solid var(--rule);
+    }
+
+    .card-link {
+      font-family: var(--font-mono);
+      font-size: .68rem;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--terra);
+      text-decoration: none;
+      padding: .3rem .75rem;
+      border: 1px solid var(--terra-light);
+      border-radius: 2px;
+      transition: background .2s, border-color .2s, color .2s;
+    }
+
+    .card-link:hover {
+      background: var(--terra);
+      border-color: var(--terra);
+      color: white;
+    }
+
+    /* ── STACK SECTION ── */
+    .stack-section {
+      padding: 3rem 0 4rem;
+    }
+
+    .stack-heading {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: .4rem;
+    }
+
+    .stack-intro {
+      font-size: .97rem;
+      color: var(--ink-soft);
+      margin-bottom: 2rem;
+      max-width: 560px;
+    }
+
+    .stack-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: .9rem;
+    }
+
+    .stack-table thead tr {
+      border-bottom: 2px solid var(--ink);
+    }
+
+    .stack-table thead th {
+      font-family: var(--font-mono);
+      font-size: .65rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--terra);
+      padding: .6rem 1rem .6rem 0;
+      text-align: left;
+      font-weight: 500;
+    }
+
+    .stack-table tbody tr {
+      border-bottom: 1px solid var(--rule);
+      opacity: 0;
+      transform: translateX(-12px);
+      transition: opacity .4s ease, transform .4s ease, background .2s;
+    }
+
+    .stack-table tbody tr.visible {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    .stack-table tbody tr:hover {
+      background: var(--card);
+    }
+
+    .stack-table td {
+      padding: .85rem 1rem .85rem 0;
+      vertical-align: top;
+    }
+
+    .stack-table td:first-child {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1rem;
+    }
+
+    .stack-table td a {
+      color: var(--terra);
+      text-decoration: none;
+      border-bottom: 1px solid var(--terra-light);
+      transition: border-color .2s;
+    }
+
+    .stack-table td a:hover {
+      border-bottom-color: var(--terra);
+    }
+
+    .stack-table .cadence {
+      font-family: var(--font-mono);
+      font-size: .72rem;
+      color: var(--ink-soft);
+    }
+
+    .stack-table .cost-tag {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: .6rem;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      padding: .2rem .5rem;
+      border-radius: 2px;
+    }
+
+    /* ── UPGRADE CALLOUT ── */
+    .callout {
+      margin: 2.5rem 0 0;
+      background: var(--ink);
+      color: var(--cream);
+      padding: 2rem 2.25rem;
+      border-radius: 2px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 1.5rem;
+      align-items: center;
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity .55s ease, transform .55s ease;
+    }
+
+    .callout.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .callout-label {
+      font-family: var(--font-mono);
+      font-size: .65rem;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+      color: var(--terra);
+      margin-bottom: .5rem;
+    }
+
+    .callout-text {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      font-style: italic;
+      line-height: 1.4;
+    }
+
+    .callout-text strong {
+      font-style: normal;
+      color: white;
+    }
+
+    .callout-cta {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: .7rem;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: white;
+      border: 1px solid rgba(255,255,255,.3);
+      padding: .7rem 1.25rem;
+      border-radius: 2px;
+      text-decoration: none;
+      transition: background .2s, border-color .2s;
+      white-space: nowrap;
+    }
+
+    .callout-cta:hover {
+      background: var(--terra);
+      border-color: var(--terra);
+    }
+
+    /* ── SOURCES ── */
+    .sources-section {
+      padding: 2.5rem 0 4rem;
+      border-top: 1px solid var(--rule);
+    }
+
+    .sources-heading {
+      font-family: var(--font-mono);
+      font-size: .7rem;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
+      margin-bottom: 1.25rem;
+    }
+
+    .sources-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: .4rem .75rem;
+    }
+
+    .sources-grid a {
+      font-size: .8rem;
+      color: var(--ink-soft);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: color .2s, border-color .2s;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      display: block;
+    }
+
+    .sources-grid a:hover {
+      color: var(--terra);
+      border-bottom-color: var(--terra-light);
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      border-top: 1px solid var(--rule);
+      padding: 1.5rem 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--font-mono);
+      font-size: .65rem;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--rule);
+    }
+
+    /* ── ANIMATIONS ── */
+    @keyframes fadeUp {
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 640px) {
+      .card-header {
+        grid-template-columns: 56px 1fr;
+        grid-template-rows: auto auto;
+      }
+      .card-badges {
+        grid-column: 1 / -1;
+        flex-direction: row;
+        align-items: flex-start;
+      }
+      .card-number { font-size: 3rem; }
+      .card-body,
+      .card-links {
+        padding-left: 1.75rem;
+      }
+      .card-grid { grid-template-columns: 1fr; }
+      .callout { grid-template-columns: 1fr; }
+      .masthead h1 { font-size: 2.6rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ══ MASTHEAD ══════════════════════════════════════════════════════════ -->
+<header class="masthead">
+  <div class="container">
+    <div class="masthead-meta">
+      Promo Industry Intelligence &nbsp;·&nbsp; Apparel Trends &nbsp;·&nbsp; May 2026
+    </div>
+    <h1>Where to Track<br><em>Apparel Trends</em></h1>
+    <p class="masthead-sub">The five platforms that matter for promotional products sales &amp; marketing</p>
+    <div class="masthead-strip">
+      <span>Deep Research Report</span>
+      <span>·</span>
+      <span>5 Platforms Reviewed</span>
+      <span>·</span>
+      <span>Free &amp; Paid Options</span>
+      <span>·</span>
+      <span>Community-Validated</span>
+    </div>
+  </div>
+</header>
+
+<!-- ══ INTRO ══════════════════════════════════════════════════════════════ -->
+<section class="intro">
+  <div class="container">
+    <p>
+      In the promo space, being half a step ahead on color and silhouette isn't a luxury —
+      it's how you win the pitch. This report covers the platforms actually used by designers,
+      marketers, and buyers to track what's coming, <strong>cross-referenced against Reddit,
+      Twitter, and trade community feedback</strong> to cut through the vendor noise.
+      Ranked by practical utility for a distributor or marketing pro, not a product developer.
+    </p>
+  </div>
+</section>
+
+<!-- ══ THE FIVE PLATFORMS ══════════════════════════════════════════════════ -->
+<div class="container">
+  <div class="section-label">The Five Platforms</div>
+
+  <div class="trends-list">
+
+    <!-- ── CARD 1: WGSN ── -->
+    <article class="trend-card reveal">
+      <div class="card-header">
+        <div class="card-number">01</div>
+        <div class="card-title-area">
+          <h2 class="card-title">
+            <a href="https://www.wgsn.com/en" target="_blank" rel="noopener">WGSN</a>
+          </h2>
+          <p class="card-subtitle">The Industry Gold Standard — used by every major supplier</p>
+        </div>
+        <div class="card-badges">
+          <span class="badge badge-freemium">Freemium</span>
+          <span class="badge badge-paid">From $59/mo</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <p class="card-desc">
+          The platform your blank apparel suppliers (Next Level, Bella+Canvas, Port Authority)
+          use when planning new colorways. WGSN seasonal color stories become your supplier catalog
+          12–18 months later. When a WGSN forecast calls for sage and terracotta, those colors land
+          in your ESP database the following season. Understanding their direction lets you speak
+          credibly about color and silhouette trends with apparel-forward clients — before they see
+          it anywhere else.
+        </p>
+        <div class="card-stat">
+          "TrendCurve AI claims 94% forecast accuracy up to a year ahead — and suppliers build inventory around it."
+        </div>
+        <p class="card-desc">
+          Founded 1998, used by 6,500+ brands globally. Their
+          <a href="https://www.wgsn.com/fashion/" target="_blank" rel="noopener">WGSN Insider blog</a>
+          is free and genuinely useful. The <a href="https://startbywgsn.com/pick-a-plan" target="_blank" rel="noopener">by WGSN entry tier</a>
+          at $59/month covers seasonal direction well enough for most promo needs.
+          Enterprise pricing ($15K–$25K/year) is built for product development teams, not distributors.
+        </p>
+        <div class="card-grid">
+          <div class="card-grid-item">
+            <div class="label">Best Use</div>
+            <div class="value">Validate color conversations with clients; get ahead of seasonal palette shifts before suppliers announce them</div>
+          </div>
+          <div class="card-grid-item">
+            <div class="label">Limitation</div>
+            <div class="value">Marc Worth (WGSN's own founder) warned it homogenizes fashion — everyone uses the same templates</div>
+          </div>
+          <div class="card-grid-item">
+            <div class="label">Free Access</div>
+            <div class="value">WGSN Insider blog, mini trend reports, YouTube channel — all no-cost and genuinely useful</div>
+          </div>
+          <div class="card-grid-item">
+            <div class="label">Promo Relevance</div>
+            <div class="value">High — direct line from WGSN color story to supplier catalog 12–18 months later</div>
+          </div>
+        </div>
+      </div>
+      <div class="card-links">
+        <a class="card-link" href="https://www.wgsn.com/en" target="_blank" rel="noopener">wgsn.com</a>
+        <a class="card-link" href="https://www.wgsn.com/fashion/" target="_blank" rel="noopener">Free Insider Blog</a>
+        <a class="card-link" href="https://startbywgsn.com/pick-a-plan" target="_blank" rel="noopener">by WGSN Pricing</a>
+        <a class="card-link" href="https://www.youtube.com/@WGSN" target="_blank" rel="noopener">YouTube Channel</a>
+      </div>
+    </article>
+
+    <!-- ── CARD 2: PINTEREST PREDICTS ── -->
+    <article class="trend-card reveal">
+      <div class="card-header">
+        <div class="card-number">02</div>
+        <div class="card-title-area">
+          <h2 class="card-title">
+            <a href="https://business.pinterest.com/pinterest-predicts/" target="_blank" rel="noopener">Pinterest Predicts</a>
+          </h2>
+          <p class="card-subtitle">Best free consumer signal — built on purchase intent, not aspiration</p>
+        </div>
+        <div class="card-badges">
+          <span class="badge badge-free">Free</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <p class="card-desc">
+          Pinterest's annual trend forecast, published every December for the coming year.
+          Built on analysis of billions of keyword and visual searches by ~500 million monthly
+          active users. The key differentiator: Pinterest Predicts focuses on <em>emerging</em>
+          trends — things not yet mainstream — and its users are in planning and purchasing
+          mode, not just browsing. That means the data is purchase-intent-forward rather than
+          purely inspirational.
+        </p>
+        <div class="card-stat">
+          "88% accuracy rate over six years — the strongest free public trend signal available."
+        </div>
+        <p class="card-desc">
+          If Pinterest calls out "quiet luxury" or "social sports" as emerging themes, those
+          are reliable signals for what corporate gifting clients and event sponsors will want
+          on their branded merch 6–18 months out. Use a free
+          <a href="https://business.pinterest.com/" target="_blank" rel="noopener">Pinterest Business account</a>
+          to unlock the live Trends dashboard beyond the annual report.
+        </p>
+        <div class="card-grid">
+          <div class="card-grid-item">
+            <div class="label">Best Use</div>
+            <div class="value">Read Pinterest Predicts each December; map top aesthetic themes to product categories for the year ahead</div>
+          </div>
+          <div class="card-grid-item">
+            <div class="label">Limitation</div>
+            <div class="value">Skews female and consumer-facing — less reliable for B2B, tech, or industrial promo categories</div>
+          </div>
+          <div class="card-grid-item">
+            <div class="label">Cadence</div>
+            <div class="value">Annual report (December) + live Trends dashboard via Business account</div>
+          </div>
+          <div class="card-grid-item">
+            <div class="label">Promo Relevance</div>
+            <div class="value">Very high for marketing positioning and campaign theme development</div>
+          </div>
+        </div>
+      </div>
+      <div class="card-links">
+        <a class="card-link" href="https://business.pinterest.com/pinterest-predicts/" target="_blank" rel="noopener">Pinterest Predicts 2026</a>
+        <a class="card-link" href="https://business.pinterest.com/" target="_blank" rel="noopener">Pinterest Business (free)</a>
+        <a class="card-link" href="https://business.pinterest.com/pinterest-predicts/about/" target="_blank" rel="noopener">How It Works</a>
+      </div>
+    </article>
+
+    <!-- ── CARD 3: TRENDSTOP ── -->
+    <article class="trend-card reveal">
+      <div class="card-header">
+        <div class="card-number">03</div>
+        <div class="card-title-area">
+          <h2 class="card-title">
+            <a href="https://www.trendstop.com/" target="_blank" rel="noopener">Trendstop</a>
+          </h2>
+          <p class="card-subtitle">Best free WGSN alternative — genuinely useful, not just a teaser</p>
+        </div>
+        <div class="card-badges">
+          <span class="badge badge-freemium">Freemium</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <p class="card-desc">
+          A legitimate WGSN competitor founded in 2002, with a library of free downloadable
+          trend reports (email registration required) and a visual "TrendStream" infinite-scroll
+          feed. Designer communities consistently call Trendstop out as the best genuinely-free
+          professional resource — the free tier is not a stripped-down teaser, it has real
+          color palettes, silhouette direction, and print/pattern guidance.
+        </p>
+        <p class="card-desc">
+          Pair Trendstop with the <a href="https://doneger.com/" target="_blank" rel="noopener">Doneger Group's</a>
+          free weekly newsletter — one of the oldest trend forecasting firms in the US (1946),
+          now publishing weekly retail and merchandising intelligence that helps translate macro
+          trends into what's moving at retail. Download 2–3 Trendstop reports per season as
+          your visual reference library.
+        </p>
+        <div class="card-grid">
+          <div class="card-grid-item">
+            <div class="label">Best Use</div>
+            <div class="value">Visual palette reference; color and silhouette direction for client presentations and product spec conversations</div>
+          </div>
+          <div class="card-grid-item">
+            <div class="label">Limitation</div>
+            <div class="value">Free reports are episodic — you must actively download them; no continuous dashboard on the free tier</div>
+          </div>
+          <div class="card-grid-item">
+            <div class="label">Community Rating</div>
+            <div class="value">"Superb free trend reports available to download" — designer community surveys consistently rank it first among free resources</div>
+          </div>
+          <div class="card-grid-item">
+            <div class="label">Promo Relevance</div>
+            <div class="value">Strong — gives you the visual vocabulary to have color and direction conversations with clients</div>
+          </div>
+        </div>
+      </div>
+      <div class="card-links">
+        <a class="card-link" href="https://www.trendstop.com/" target="_blank" rel="noopener">trendstop.com</a>
+        <a class="card-link" href="https://www.trendstop.com/fashion-trend-reports/" target="_blank" rel="noopener">Free Reports</a>
+        <a class="card-link" href="https://doneger.com/" target="_blank" rel="noopener">Doneger Group</a>
+      </div>
+    </article>
+
+    <!-- ── CARD 4: ASI + PPAI ── -->
+    <article class="trend-card reveal">
+      <div class="card-header">
+        <div class="card-number">04</div>
+        <div class="card-title-area">
+          <h2 class="card-title">
+            <a href="https://members.asicentral.com/news/strategy/january-2026/top-apparel-trends-for-2026/" target="_blank" rel="noopener">ASI Central + PPAI Media</a>
+          </h2>
+          <p class="card-subtitle">The translation layer — where fashion trends become sellable SKUs</p>
+        </div>
+        <div class="card-badges">
+          <span class="badge badge-free">Free</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <p class="card-desc">
+          The two dominant trade association platforms for the promo industry. ASI
+          (Advertising Specialty Institute) and PPAI (Promotional Products Association
+          International) both publish regular apparel-specific trend content —
+          color forecasts, silhouette direction, fabric stories — translated directly
+          into what is available from promo suppliers. <strong>These are the only sources on
+          this list that speak the industry's own language.</strong> They reference
+          actual supplier lines, decoration methods, and tie trends to sellable SKUs.
+        </p>
+        <p class="card-desc">
+          ASI's annual "Top Apparel Trends" feature (see their
+          <a href="https://members.asicentral.com/news/strategy/january-2026/top-apparel-trends-for-2026/" target="_blank" rel="noopener">January 2026 piece</a>)
+          and <a href="https://www.ppai.org/media-hub/the-2025-fall-fashion-preview/" target="_blank" rel="noopener">PPAI's seasonal fashion previews</a>
+          are your best tools for converting macro trend intelligence into specific
+          product recommendations. Use these as your translation layer after identifying
+          a direction from WGSN or Pinterest.
+        </p>
+        <div class="card-grid">
+          <div class="card-grid-item">
+            <div class="label">Best Use</div>
+            <div class="value">Translate macro trend direction into specific supplier items — "WGSN said sage, here's the Port Authority jacket"</div>
+          </div>
+          <div class="card-grid-item">
+            <div class="label">Limitation</div>
+            <div class="value">Trade journalism, not forecasting — they report confirmed trends, not emerging ones; content influenced by advertiser relationships</div>
+          </div>
+          <div class="card-grid-item">
+            <div class="label">Access</div>
+            <div class="value">ASI freely accessible online; PPAI Media free with basic membership</div>
+          </div>
+          <div class="card-grid-item">
+            <div class="label">Promo Relevance</div>
+            <div class="value">Maximum — uniquely promo-specific. No other platform bridges fashion trends to your actual product catalog</div>
+          </div>
+        </div>
+      </div>
+      <div class="card-links">
+        <a class="card-link" href="https://members.asicentral.com/news/strategy/january-2026/top-apparel-trends-for-2026/" target="_blank" rel="noopener">ASI 2026 Apparel Trends</a>
+        <a class="card-link" href="https://www.ppai.org/media-hub/" target="_blank" rel="noopener">PPAI Media Hub</a>
+        <a class="card-link" href="https://www.ppai.org/media-hub/the-2025-fall-fashion-preview/" target="_blank" rel="noopener">PPAI Fall Preview</a>
+        <a class="card-link" href="https://www.asicentral.com/" target="_blank" rel="noopener">ASI Central</a>
+      </div>
+    </article>
+
+    <!-- ── CARD 5: TRENDHUNTER ── -->
+    <article class="trend-card reveal">
+      <div class="card-header">
+        <div class="card-number">05</div>
+        <div class="card-title-area">
+          <h2 class="card-title">
+            <a href="https://www.trendhunter.com/" target="_blank" rel="noopener">Trendhunter</a>
+          </h2>
+          <p class="card-subtitle">Best for sales narratives — the cultural context behind every trend</p>
+        </div>
+        <div class="card-badges">
+          <span class="badge badge-freemium">Freemium</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <p class="card-desc">
+          The world's largest trend intelligence platform by volume — 407,000+ trend spotters,
+          AI-powered scoring, coverage across fashion, tech, marketing, design, and lifestyle.
+          Where Trendhunter earns its place in this list isn't depth on apparel specifically,
+          but in explaining the <em>cultural driver</em> behind each trend. It will tell you
+          why gorpcore happened or what's fueling the quiet luxury aesthetic from a sociological angle.
+        </p>
+        <div class="card-stat">
+          "Use Trendhunter to turn a trend observation into a compelling narrative that justifies the purchase to a client's leadership."
+        </div>
+        <p class="card-desc">
+          That context is powerful in a sales conversation — it lets you position branded
+          apparel not just as "what's trending" but as reflecting something meaningful about
+          the client's audience. The
+          <a href="https://www.trendhunter.com/trends/fashion" target="_blank" rel="noopener">fashion category</a>
+          is free to browse. Paid reports (custom, $500–$2,000+) are built for innovation
+          teams, not distributors.
+        </p>
+        <div class="card-grid">
+          <div class="card-grid-item">
+            <div class="label">Best Use</div>
+            <div class="value">Pitch deck narrative — frame branded apparel around a cultural moment rather than a product spec</div>
+          </div>
+          <div class="card-grid-item">
+            <div class="label">Limitation</div>
+            <div class="value">Fashion is one category among hundreds; can lag trend emergence by weeks due to user-contributed content review cycle</div>
+          </div>
+          <div class="card-grid-item">
+            <div class="label">Free Tier</div>
+            <div class="value">Browsable trend articles by category — fashion, marketing, lifestyle — no signup required</div>
+          </div>
+          <div class="card-grid-item">
+            <div class="label">Promo Relevance</div>
+            <div class="value">Strong for marketing strategy; moderate for specific apparel direction</div>
+          </div>
+        </div>
+      </div>
+      <div class="card-links">
+        <a class="card-link" href="https://www.trendhunter.com/" target="_blank" rel="noopener">trendhunter.com</a>
+        <a class="card-link" href="https://www.trendhunter.com/trends/fashion" target="_blank" rel="noopener">Fashion Trends (free)</a>
+        <a class="card-link" href="https://www.trendhunter.com/plans" target="_blank" rel="noopener">Paid Plans</a>
+      </div>
+    </article>
+
+  </div><!-- /trends-list -->
+</div><!-- /container -->
+
+<!-- ══ PRACTICAL STACK ══════════════════════════════════════════════════════ -->
+<div class="container">
+  <div class="section-label">The No-Cost Practical Stack</div>
+  <div class="stack-section">
+    <h2 class="stack-heading">Your Free Intelligence System</h2>
+    <p class="stack-intro">
+      Five sources, zero budget. Each one fills a different role in the intelligence chain —
+      from early signal to pitch-ready narrative.
+    </p>
+
+    <table class="stack-table">
+      <thead>
+        <tr>
+          <th>Source</th>
+          <th>Cadence</th>
+          <th>Your Job</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="reveal-row">
+          <td><a href="https://business.pinterest.com/pinterest-predicts/" target="_blank" rel="noopener">Pinterest Predicts</a></td>
+          <td class="cadence">Each December</td>
+          <td>Set your consumer-trend calendar for the year ahead</td>
+        </tr>
+        <tr class="reveal-row">
+          <td><a href="https://www.wgsn.com/fashion/" target="_blank" rel="noopener">WGSN Insider Blog</a></td>
+          <td class="cadence">Weekly</td>
+          <td>Track color and macro direction; note Color of the Year announcements</td>
+        </tr>
+        <tr class="reveal-row">
+          <td><a href="https://www.trendstop.com/fashion-trend-reports/" target="_blank" rel="noopener">Trendstop Reports</a></td>
+          <td class="cadence">2–3× per season</td>
+          <td>Build a visual palette library; reference in client presentations</td>
+        </tr>
+        <tr class="reveal-row">
+          <td><a href="https://members.asicentral.com/news/strategy/january-2026/top-apparel-trends-for-2026/" target="_blank" rel="noopener">ASI Trend Features</a></td>
+          <td class="cadence">Monthly</td>
+          <td>Translate macro trends into specific supplier items and colorways</td>
+        </tr>
+        <tr class="reveal-row">
+          <td><a href="https://www.ppai.org/media-hub/" target="_blank" rel="noopener">PPAI Media</a></td>
+          <td class="cadence">Around Expo</td>
+          <td>Validate what's actually hitting the promo market from suppliers</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="callout reveal">
+      <div>
+        <div class="callout-label">One Paid Upgrade Worth Considering</div>
+        <p class="callout-text">
+          <strong>"by WGSN" at $59/month</strong> is worth it if you have clients in retail, events,
+          or brand-forward industries where being genuinely ahead of color and style is a competitive
+          differentiator in the sales conversation.
+        </p>
+      </div>
+      <a class="callout-cta" href="https://startbywgsn.com/pick-a-plan" target="_blank" rel="noopener">View Plans →</a>
+    </div>
+  </div>
+</div>
+
+<!-- ══ ADDITIONAL RESOURCES ══════════════════════════════════════════════════ -->
+<div class="container">
+  <div class="sources-section">
+    <div class="sources-heading">Additional Resources Referenced</div>
+    <div class="sources-grid">
+      <a href="https://wwd.com/fashion-news/fashion-trends/" target="_blank" rel="noopener">WWD — Fashion Trends</a>
+      <a href="https://www.pantone.com/fashion-color-trend-report" target="_blank" rel="noopener">Pantone Fashion Color Report</a>
+      <a href="https://trendalytics.co/" target="_blank" rel="noopener">Trendalytics (retail/AI)</a>
+      <a href="https://www.boundlessnetwork.com/blog/how-to-incorporate-trends-in-promo-without-that-fleeting-feeling" target="_blank" rel="noopener">Boundless — Promo Trend Guide</a>
+      <a href="https://successfulfashiondesigner.com/free-fashion-trend-forecasting-websites/" target="_blank" rel="noopener">91 Free Trend Forecasting Sites (list)</a>
+      <a href="https://www.techpacks.co/blog/the-5-best-free-trend-forecasting-sources" target="_blank" rel="noopener">TechPacks — Top 5 Free Sources</a>
+      <a href="https://bamko.net/blog/ppai-2025-predictions" target="_blank" rel="noopener">PPAI 2025 Predictions (Bamko)</a>
+      <a href="https://fashiontheoryco.substack.com/p/wgsn-and-fashion-forecasting" target="_blank" rel="noopener">WGSN & Forecasting — Fashion Theory</a>
+      <a href="https://www.klsdevelopment.com/post/a-comprehensive-guide-to-fashion-trend-forecasting-agencies" target="_blank" rel="noopener">KLS — Forecasting Agency Guide</a>
+      <a href="https://www.joininflow.io/blogs/which-fashion-trend-forecasting-platforms-offer-the-most-insightful-data-analysis-features" target="_blank" rel="noopener">Inflow — Platform Comparison</a>
+    </div>
+  </div>
+</div>
+
+<!-- ══ FOOTER ══════════════════════════════════════════════════════════════ -->
+<footer>
+  <div class="container" style="display:flex;justify-content:space-between;width:100%">
+    <span>Apparel Trend Intelligence Report · May 2026</span>
+    <span>Promo Industry Edition</span>
+  </div>
+</footer>
+
+<script>
+  // Staggered scroll-reveal via IntersectionObserver
+  const cards = document.querySelectorAll('.trend-card.reveal');
+  const rows  = document.querySelectorAll('.reveal-row');
+  const misc  = document.querySelectorAll('.callout.reveal');
+
+  const obs = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        obs.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+
+  cards.forEach((el, i) => {
+    el.style.transitionDelay = `${i * 0.06}s`;
+    obs.observe(el);
+  });
+
+  misc.forEach(el => obs.observe(el));
+
+  // Table rows with stagger
+  const rowObs = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        const idx = Array.from(rows).indexOf(entry.target);
+        setTimeout(() => {
+          entry.target.classList.add('visible');
+        }, idx * 80);
+        rowObs.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+
+  rows.forEach(el => rowObs.observe(el));
+</script>
+
+</body>
+</html>
